@@ -1,6 +1,6 @@
 // Service worker Lavegabon : cache simple (phase 2).
 // Les notifications push (relais Cloudflare + FCM) s'ajouteront en phase 6.
-const CACHE = 'lav-v2';
+const CACHE = 'lav-v3';
 const CORE = ['./', './index.html', './offline.html', './manifest.webmanifest', './icons/logo.svg', './icons/icon-192.png'];
 
 self.addEventListener('install', (e) => {

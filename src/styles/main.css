@@ -192,3 +192,9 @@ fieldset.choix small { display: block; font-weight: 400; color: var(--doux); }
 .info form.ed{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
 .info form.ed input,.info form.ed select{flex:1 1 100%;min-width:0}
 .card h2 .edit{font-size:1rem;margin-left:.5rem;text-decoration:none;vertical-align:middle}
+
+/* BUREAU-v1 */
+@media (min-width:900px){
+main{max-width:960px}
+.tabs{left:50%;right:auto;width:min(640px,94vw);transform:translateX(-50%);border-radius:16px 16px 0 0}
+}
